@@ -21,7 +21,7 @@
   "GeneratedBy": [
     {
       "Name": "NEMAR NinaPro BIDS-EMG conversion",
-      "Description": "Deterministic conversion of the upstream MATLAB files to BIDS-EMG (24-bit BDF, channels.tsv, events.tsv, participants.tsv); signal values are not changed; units are n/a where upstream states none. Code: lanes/ninapro/bin of the NEMAR digestion framework campaign."
+      "Description": "Deterministic conversion of the upstream MATLAB files to BIDS-EMG (24-bit BDF, channels.tsv, events.tsv, participants.tsv); signal values are preserved to within the quantisation step of the 24-bit BDF files; units are n/a where upstream states none. Code: lanes/ninapro/bin of the NEMAR digestion framework campaign."
     }
   ],
   "HowToAcknowledge": "Please cite the figshare record https://doi.org/10.25405/data.ncl.9577598.v1 and the data descriptor https://doi.org/10.3389/fnins.2019.00891.",
