@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EMG and data glove dataset for dexterous myoelectric control",
+  "description": "A BIDS-EMG derivative conversion of the 8th NinaPro database, containing 16-channel surface EMG, inertial signals (accelerometer, gyroscope, magnetometer) and 18-DOF data-glove recordings during nine finger and hand movements. Data come from ten able-bodied participants and two right-hand transradial amputees, with three acquisitions each (about 8.49 h in total), resampled to 2 kHz. The dataset is intended for estimating and reconstructing finger movement for dexterous myoelectric prosthesis control.",
+  "methods_description": "Sixteen Delsys Trigno IM sensors were placed in two rows of eight around the right forearm at the radiohumeral joint, with no specific muscle targeted. Finger kinematics were recorded with a Cyberglove 2 worn on the left hand. Participants performed slow finger movements over three sequential acquisitions: two with 10 repetitions per movement and one with 2 repetitions. Upstream streams were acquired at 1111 Hz (sEMG), 148 Hz (accelerometer, gyroscope), 74 Hz (magnetometer) and 100 Hz (glove), then upsampled to 2 kHz and synchronised. They were converted to 24-bit BDF.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Agamemnon Krasoulis": {},
     "Sethu Vijayakumar": {
@@ -8,6 +13,31 @@
     },
     "K. Nazarpour": {}
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "data glove"
+    },
+    {
+      "term": "myoelectric control"
+    },
+    {
+      "term": "prosthetics"
+    },
+    {
+      "term": "finger movement"
+    },
+    {
+      "term": "NinaPro"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25405/data.ncl.9577598.v1",
@@ -35,14 +65,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "EMG and data glove dataset for dexterous myoelectric control",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "30.41 GB (37 files)"
   ],
@@ -52,32 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-EMG derivative conversion of the 8th NinaPro database, containing 16-channel surface EMG, inertial signals (accelerometer, gyroscope, magnetometer) and 18-DOF data-glove recordings during nine finger and hand movements. Data come from ten able-bodied subjects and two right-hand transradial amputees, with three acquisitions each (about 8.49 hours in total). All streams were resampled to 2 kHz upstream. The dataset is intended for estimating and reconstructing finger movement for dexterous myoelectric control.",
-  "methods_description": "Sixteen active double-differential Delsys Trigno IM sensors were placed in two rows around the right forearm at the radiohumeral joint, and finger kinematics were recorded with a Cyberglove 2 worn on the left hand. Native acquisition rates were 1111 Hz for sEMG, 148 Hz for accelerometer and gyroscope, 74 Hz for magnetometer and 100 Hz for glove; upstream authors resampled all signals to 2 kHz. Each subject performed three sequential acquisitions of slow finger movements, and the files were converted to 24-bit BDF.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "data glove"
-    },
-    {
-      "term": "myoelectric control"
-    },
-    {
-      "term": "finger movements"
-    },
-    {
-      "term": "prosthetics"
-    },
-    {
-      "term": "NinaPro"
-    }
-  ],
-  "source_hash": "8ee2de39343cbc843f4b78bc119497c20350b527b0815f691a6f2b3c07d49ffa"
+  "source_hash": "dd0a78b0e6514470f65c9d49865d18145f18c50a4d98339606b1829229a3044d"
 }
