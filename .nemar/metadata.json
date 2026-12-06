@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EMG and data glove dataset for dexterous myoelectric control",
-  "description": "A BIDS-EMG derivative conversion of the 8th NinaPro database, containing 16-channel surface EMG, inertial signals (accelerometer, gyroscope, magnetometer) and 18-DOF data-glove recordings during nine finger and hand movements. Data come from ten able-bodied participants and two right-hand transradial amputees, with three acquisitions each (about 8.49 h in total), resampled to 2 kHz. The dataset is intended for estimating and reconstructing finger movement for dexterous myoelectric prosthesis control.",
-  "methods_description": "Sixteen Delsys Trigno IM sensors were placed in two rows of eight around the right forearm at the radiohumeral joint, with no specific muscle targeted. Finger kinematics were recorded with a Cyberglove 2 worn on the left hand. Participants performed slow finger movements over three sequential acquisitions: two with 10 repetitions per movement and one with 2 repetitions. Upstream streams were acquired at 1111 Hz (sEMG), 148 Hz (accelerometer, gyroscope), 74 Hz (magnetometer) and 100 Hz (glove), then upsampled to 2 kHz and synchronised. They were converted to 24-bit BDF.",
+  "description": "A BIDS-EMG derivative conversion of the 8th NinaPro database, containing 16-channel surface EMG, inertial signals (accelerometer, gyroscope, magnetometer) and 18-DOF data-glove recordings during nine finger and hand movements. Data come from ten able-bodied participants and two right-hand transradial amputees, with three acquisitions each (36 recordings, about 8.49 h). It is intended for estimating and reconstructing finger movement for dexterous myoelectric control.",
+  "methods_description": "Sixteen Delsys Trigno IM double-differential sensors were placed in two rows of eight around the right forearm at the radiohumeral joint. Finger kinematics were recorded with a calibrated Cyberglove 2 worn on the contralateral hand. Upstream acquisition rates were 1111 Hz for sEMG, 148 Hz for accelerometer and gyroscope, 74 Hz for magnetometer and 100 Hz for the glove. All streams were upsampled and synchronised at 2 kHz upstream. Files were converted to 24-bit BDF with channels, events and participants tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,10 +29,10 @@
       "term": "myoelectric control"
     },
     {
-      "term": "prosthetics"
+      "term": "finger movement"
     },
     {
-      "term": "finger movement"
+      "term": "prosthetics"
     },
     {
       "term": "NinaPro"
@@ -76,8 +76,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "dd0a78b0e6514470f65c9d49865d18145f18c50a4d98339606b1829229a3044d"
+  "source_hash": "1fda4c3b1c495c6b81774acd2d2584f7437b5cfd69cd9f120611fa76b88955c2"
 }
