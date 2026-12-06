@@ -28,5 +28,6 @@
   "EthicsApprovals": [
     "All experiments were performed in accordance with the Declaration of Helsinki and were approved by the local Ethics Committees of the School of Informatics, University of Edinburgh and School of Engineering, Newcastle University."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.1",
+  "DatasetDOI": "10.82901/nemar.nm001289"
 }
