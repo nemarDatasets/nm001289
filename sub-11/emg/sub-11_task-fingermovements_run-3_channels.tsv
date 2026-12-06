@@ -1,0 +1,179 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG01	EMG	n/a	n/a	n/a	sEMG of sensor 1 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG02	EMG	n/a	n/a	n/a	sEMG of sensor 2 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG03	EMG	n/a	n/a	n/a	sEMG of sensor 3 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG04	EMG	n/a	n/a	n/a	sEMG of sensor 4 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG05	EMG	n/a	n/a	n/a	sEMG of sensor 5 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG06	EMG	n/a	n/a	n/a	sEMG of sensor 6 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG07	EMG	n/a	n/a	n/a	sEMG of sensor 7 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG08	EMG	n/a	n/a	n/a	sEMG of sensor 8 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG09	EMG	n/a	n/a	n/a	sEMG of sensor 9 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG10	EMG	n/a	n/a	n/a	sEMG of sensor 10 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG11	EMG	n/a	n/a	n/a	sEMG of sensor 11 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG12	EMG	n/a	n/a	n/a	sEMG of sensor 12 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG13	EMG	n/a	n/a	n/a	sEMG of sensor 13 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG14	EMG	n/a	n/a	n/a	sEMG of sensor 14 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG15	EMG	n/a	n/a	n/a	sEMG of sensor 15 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+EMG16	EMG	n/a	n/a	n/a	sEMG of sensor 16 of 16 (double-differential Delsys Trigno IM sensor, two rows of eight around the right forearm at the radiohumeral joint; no specific muscle targeted; row of each column not documented upstream)	2000	good	n/a
+ACC01	ACCEL	n/a	n/a	n/a	accelerometer, column 1 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC02	ACCEL	n/a	n/a	n/a	accelerometer, column 2 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC03	ACCEL	n/a	n/a	n/a	accelerometer, column 3 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC04	ACCEL	n/a	n/a	n/a	accelerometer, column 4 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC05	ACCEL	n/a	n/a	n/a	accelerometer, column 5 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC06	ACCEL	n/a	n/a	n/a	accelerometer, column 6 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC07	ACCEL	n/a	n/a	n/a	accelerometer, column 7 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC08	ACCEL	n/a	n/a	n/a	accelerometer, column 8 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC09	ACCEL	n/a	n/a	n/a	accelerometer, column 9 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC10	ACCEL	n/a	n/a	n/a	accelerometer, column 10 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC11	ACCEL	n/a	n/a	n/a	accelerometer, column 11 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC12	ACCEL	n/a	n/a	n/a	accelerometer, column 12 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC13	ACCEL	n/a	n/a	n/a	accelerometer, column 13 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC14	ACCEL	n/a	n/a	n/a	accelerometer, column 14 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC15	ACCEL	n/a	n/a	n/a	accelerometer, column 15 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC16	ACCEL	n/a	n/a	n/a	accelerometer, column 16 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC17	ACCEL	n/a	n/a	n/a	accelerometer, column 17 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC18	ACCEL	n/a	n/a	n/a	accelerometer, column 18 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC19	ACCEL	n/a	n/a	n/a	accelerometer, column 19 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC20	ACCEL	n/a	n/a	n/a	accelerometer, column 20 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC21	ACCEL	n/a	n/a	n/a	accelerometer, column 21 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC22	ACCEL	n/a	n/a	n/a	accelerometer, column 22 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC23	ACCEL	n/a	n/a	n/a	accelerometer, column 23 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC24	ACCEL	n/a	n/a	n/a	accelerometer, column 24 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC25	ACCEL	n/a	n/a	n/a	accelerometer, column 25 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC26	ACCEL	n/a	n/a	n/a	accelerometer, column 26 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC27	ACCEL	n/a	n/a	n/a	accelerometer, column 27 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC28	ACCEL	n/a	n/a	n/a	accelerometer, column 28 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC29	ACCEL	n/a	n/a	n/a	accelerometer, column 29 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC30	ACCEL	n/a	n/a	n/a	accelerometer, column 30 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC31	ACCEL	n/a	n/a	n/a	accelerometer, column 31 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC32	ACCEL	n/a	n/a	n/a	accelerometer, column 32 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC33	ACCEL	n/a	n/a	n/a	accelerometer, column 33 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC34	ACCEL	n/a	n/a	n/a	accelerometer, column 34 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC35	ACCEL	n/a	n/a	n/a	accelerometer, column 35 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC36	ACCEL	n/a	n/a	n/a	accelerometer, column 36 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC37	ACCEL	n/a	n/a	n/a	accelerometer, column 37 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC38	ACCEL	n/a	n/a	n/a	accelerometer, column 38 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC39	ACCEL	n/a	n/a	n/a	accelerometer, column 39 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC40	ACCEL	n/a	n/a	n/a	accelerometer, column 40 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC41	ACCEL	n/a	n/a	n/a	accelerometer, column 41 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC42	ACCEL	n/a	n/a	n/a	accelerometer, column 42 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC43	ACCEL	n/a	n/a	n/a	accelerometer, column 43 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC44	ACCEL	n/a	n/a	n/a	accelerometer, column 44 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC45	ACCEL	n/a	n/a	n/a	accelerometer, column 45 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC46	ACCEL	n/a	n/a	n/a	accelerometer, column 46 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC47	ACCEL	n/a	n/a	n/a	accelerometer, column 47 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+ACC48	ACCEL	n/a	n/a	n/a	accelerometer, column 48 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO01	GYRO	n/a	n/a	n/a	gyroscope, column 1 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO02	GYRO	n/a	n/a	n/a	gyroscope, column 2 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO03	GYRO	n/a	n/a	n/a	gyroscope, column 3 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO04	GYRO	n/a	n/a	n/a	gyroscope, column 4 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO05	GYRO	n/a	n/a	n/a	gyroscope, column 5 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO06	GYRO	n/a	n/a	n/a	gyroscope, column 6 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO07	GYRO	n/a	n/a	n/a	gyroscope, column 7 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO08	GYRO	n/a	n/a	n/a	gyroscope, column 8 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO09	GYRO	n/a	n/a	n/a	gyroscope, column 9 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO10	GYRO	n/a	n/a	n/a	gyroscope, column 10 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO11	GYRO	n/a	n/a	n/a	gyroscope, column 11 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO12	GYRO	n/a	n/a	n/a	gyroscope, column 12 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO13	GYRO	n/a	n/a	n/a	gyroscope, column 13 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO14	GYRO	n/a	n/a	n/a	gyroscope, column 14 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO15	GYRO	n/a	n/a	n/a	gyroscope, column 15 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO16	GYRO	n/a	n/a	n/a	gyroscope, column 16 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO17	GYRO	n/a	n/a	n/a	gyroscope, column 17 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO18	GYRO	n/a	n/a	n/a	gyroscope, column 18 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO19	GYRO	n/a	n/a	n/a	gyroscope, column 19 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO20	GYRO	n/a	n/a	n/a	gyroscope, column 20 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO21	GYRO	n/a	n/a	n/a	gyroscope, column 21 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO22	GYRO	n/a	n/a	n/a	gyroscope, column 22 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO23	GYRO	n/a	n/a	n/a	gyroscope, column 23 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO24	GYRO	n/a	n/a	n/a	gyroscope, column 24 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO25	GYRO	n/a	n/a	n/a	gyroscope, column 25 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO26	GYRO	n/a	n/a	n/a	gyroscope, column 26 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO27	GYRO	n/a	n/a	n/a	gyroscope, column 27 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO28	GYRO	n/a	n/a	n/a	gyroscope, column 28 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO29	GYRO	n/a	n/a	n/a	gyroscope, column 29 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO30	GYRO	n/a	n/a	n/a	gyroscope, column 30 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO31	GYRO	n/a	n/a	n/a	gyroscope, column 31 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO32	GYRO	n/a	n/a	n/a	gyroscope, column 32 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO33	GYRO	n/a	n/a	n/a	gyroscope, column 33 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO34	GYRO	n/a	n/a	n/a	gyroscope, column 34 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO35	GYRO	n/a	n/a	n/a	gyroscope, column 35 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO36	GYRO	n/a	n/a	n/a	gyroscope, column 36 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO37	GYRO	n/a	n/a	n/a	gyroscope, column 37 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO38	GYRO	n/a	n/a	n/a	gyroscope, column 38 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO39	GYRO	n/a	n/a	n/a	gyroscope, column 39 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO40	GYRO	n/a	n/a	n/a	gyroscope, column 40 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO41	GYRO	n/a	n/a	n/a	gyroscope, column 41 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO42	GYRO	n/a	n/a	n/a	gyroscope, column 42 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO43	GYRO	n/a	n/a	n/a	gyroscope, column 43 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO44	GYRO	n/a	n/a	n/a	gyroscope, column 44 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO45	GYRO	n/a	n/a	n/a	gyroscope, column 45 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO46	GYRO	n/a	n/a	n/a	gyroscope, column 46 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO47	GYRO	n/a	n/a	n/a	gyroscope, column 47 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GYRO48	GYRO	n/a	n/a	n/a	gyroscope, column 48 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG01	MAGN	n/a	n/a	n/a	magnetometer, column 1 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG02	MAGN	n/a	n/a	n/a	magnetometer, column 2 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG03	MAGN	n/a	n/a	n/a	magnetometer, column 3 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG04	MAGN	n/a	n/a	n/a	magnetometer, column 4 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG05	MAGN	n/a	n/a	n/a	magnetometer, column 5 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG06	MAGN	n/a	n/a	n/a	magnetometer, column 6 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG07	MAGN	n/a	n/a	n/a	magnetometer, column 7 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG08	MAGN	n/a	n/a	n/a	magnetometer, column 8 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG09	MAGN	n/a	n/a	n/a	magnetometer, column 9 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG10	MAGN	n/a	n/a	n/a	magnetometer, column 10 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG11	MAGN	n/a	n/a	n/a	magnetometer, column 11 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG12	MAGN	n/a	n/a	n/a	magnetometer, column 12 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG13	MAGN	n/a	n/a	n/a	magnetometer, column 13 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG14	MAGN	n/a	n/a	n/a	magnetometer, column 14 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG15	MAGN	n/a	n/a	n/a	magnetometer, column 15 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG16	MAGN	n/a	n/a	n/a	magnetometer, column 16 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG17	MAGN	n/a	n/a	n/a	magnetometer, column 17 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG18	MAGN	n/a	n/a	n/a	magnetometer, column 18 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG19	MAGN	n/a	n/a	n/a	magnetometer, column 19 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG20	MAGN	n/a	n/a	n/a	magnetometer, column 20 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG21	MAGN	n/a	n/a	n/a	magnetometer, column 21 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG22	MAGN	n/a	n/a	n/a	magnetometer, column 22 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG23	MAGN	n/a	n/a	n/a	magnetometer, column 23 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG24	MAGN	n/a	n/a	n/a	magnetometer, column 24 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG25	MAGN	n/a	n/a	n/a	magnetometer, column 25 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG26	MAGN	n/a	n/a	n/a	magnetometer, column 26 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG27	MAGN	n/a	n/a	n/a	magnetometer, column 27 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG28	MAGN	n/a	n/a	n/a	magnetometer, column 28 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG29	MAGN	n/a	n/a	n/a	magnetometer, column 29 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG30	MAGN	n/a	n/a	n/a	magnetometer, column 30 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG31	MAGN	n/a	n/a	n/a	magnetometer, column 31 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG32	MAGN	n/a	n/a	n/a	magnetometer, column 32 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG33	MAGN	n/a	n/a	n/a	magnetometer, column 33 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG34	MAGN	n/a	n/a	n/a	magnetometer, column 34 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG35	MAGN	n/a	n/a	n/a	magnetometer, column 35 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG36	MAGN	n/a	n/a	n/a	magnetometer, column 36 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG37	MAGN	n/a	n/a	n/a	magnetometer, column 37 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG38	MAGN	n/a	n/a	n/a	magnetometer, column 38 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG39	MAGN	n/a	n/a	n/a	magnetometer, column 39 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG40	MAGN	n/a	n/a	n/a	magnetometer, column 40 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG41	MAGN	n/a	n/a	n/a	magnetometer, column 41 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG42	MAGN	n/a	n/a	n/a	magnetometer, column 42 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG43	MAGN	n/a	n/a	n/a	magnetometer, column 43 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG44	MAGN	n/a	n/a	n/a	magnetometer, column 44 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG45	MAGN	n/a	n/a	n/a	magnetometer, column 45 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG46	MAGN	n/a	n/a	n/a	magnetometer, column 46 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG47	MAGN	n/a	n/a	n/a	magnetometer, column 47 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+MAG48	MAGN	n/a	n/a	n/a	magnetometer, column 48 of 48 (3 axes x 16 sensors; column order not documented upstream)	2000	good	n/a
+GLOVE01	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 1 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE02	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 2 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE03	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 3 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE04	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 4 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE05	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 5 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE06	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 6 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE07	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 7 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE08	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 8 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE09	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 9 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE10	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 10 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE11	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 11 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE12	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 12 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE13	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 13 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE14	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 14 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE15	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 15 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE16	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 16 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE17	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 17 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a
+GLOVE18	MISC	n/a	n/a	n/a	calibrated Cyberglove 2 signal, sensor 18 of 18 (18-DOF glove on the left hand; unit not stated upstream)	2000	good	n/a

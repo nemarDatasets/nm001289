@@ -1,0 +1,60 @@
+{
+  "participant_id": {
+    "Description": "Subject label: the number of the upstream data file / zip (DB8_sN.zip, SN_E1_AM.mat)."
+  },
+  "upstream_subject_number": {
+    "Description": "Column `Subject number` of the upstream file Ninapro_DB8_SubjectsInformation.csv (the two amputees are numbered 21 and 22 there, while the record text and the file names call them subjects 11 and 12)."
+  },
+  "subject_variable_in_files": {
+    "Description": "Value of the `subject` variable stored inside the .mat files of this participant (equal to the file number for subjects 1-10; 101 and 102 inside the files S11_E1_A*.mat and S12_E1_A*.mat)."
+  },
+  "group": {
+    "Description": "Column `Hand` of the upstream subject table (Intact / Amputee)."
+  },
+  "handedness": {
+    "Description": "Column `Laterality` of the upstream table (text as published)."
+  },
+  "sex": {
+    "Description": "Column `Gender` of the upstream table (M / F as published)."
+  },
+  "age": {
+    "Description": "Age as published.",
+    "Units": "years"
+  },
+  "height_cm": {
+    "Description": "Height as published.",
+    "Units": "cm"
+  },
+  "weight_kg": {
+    "Description": "Weight as published.",
+    "Units": "kg"
+  },
+  "forearm_circumference_cm": {
+    "Description": "Column `Forearm circumference` as published (N/A where not given). Unit not stated in the column name."
+  },
+  "missing_hand": {
+    "Description": "Column `Missing hand` as published."
+  },
+  "remaining_forearm_percent": {
+    "Description": "Column `Remaining Forearm (%)` as published."
+  },
+  "years_since_amputation": {
+    "Description": "Column `Years since amputation` as published.",
+    "Units": "years"
+  },
+  "amputation_reason": {
+    "Description": "Column `Reason for the Amputation` as published."
+  },
+  "cosmetic_prosthesis_use_years": {
+    "Description": "Column `Use of cosmetic prosthesis (Years)` as published.",
+    "Units": "years"
+  },
+  "kinematic_prosthesis_use_years": {
+    "Description": "Column `Use of kinematic prosthesis (Years)` as published.",
+    "Units": "years"
+  },
+  "myoelectric_prosthesis_use_years": {
+    "Description": "Column `Use of myoelectric prosthesis (Years)` as published.",
+    "Units": "years"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "TaskName": "fingermovements",
+  "SamplingFrequency": 2000.0,
+  "RecordingDuration": 1138.0,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGChannelCount": 16,
+  "MiscChannelCount": 162,
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno IM Wireless EMG",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": {
+    "upsampling": {
+      "Description": "all signals upsampled to 2 kHz and post-synchronised by the database authors; sEMG acquired at 1111 Hz, accelerometer and gyroscope at 148 Hz, magnetometer at 74 Hz, Cyberglove at 100 Hz"
+    }
+  },
+  "EMGPlacementSchemeDescription": "16 active double-differential sensors in two rows of eight around the right forearm at the radiohumeral joint; no specific muscles targeted.",
+  "TaskDescription": "Finger movement benchmark: nine finger/hand movements repeated while following visual cues; acquisitions 1 and 2 hold 10 repetitions of each movement, acquisition 3 holds 2 (Krasoulis et al. 2019)."
+}

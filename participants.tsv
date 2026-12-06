@@ -1,0 +1,13 @@
+participant_id	upstream_subject_number	subject_variable_in_files	group	handedness	sex	age	height_cm	weight_kg	forearm_circumference_cm	missing_hand	remaining_forearm_percent	years_since_amputation	amputation_reason	cosmetic_prosthesis_use_years	kinematic_prosthesis_use_years	myoelectric_prosthesis_use_years
+sub-01	1	1	Intact	Right handed	M	27	180	75	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-02	2	2	Intact	Right handed	M	26	180	78	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-03	3	3	Intact	Right handed	M	34	185	120	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-04	4	4	Intact	Right handed	F	29	180	74	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-05	5	5	Intact	Right handed	F	34	172	76	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-06	6	6	Intact	Right handed	M	24	180	64	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-07	7	7	Intact	Right handed	M	26	183	84	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-08	8	8	Intact	Right handed	M	29	178	75	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-09	9	9	Intact	Right handed	M	24	183	98	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-10	10	10	Intact	Right handed	M	21	185	68	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-11	21	101	Amputee	Right Handed	M	30	180	76	27	Right	50	6	Accident	0	6	0
+sub-12	22	102	Amputee	Right Handed	M	56	182	90	27	Right	50	18	Cancer (epithelioid sarcoma)	0	17	2

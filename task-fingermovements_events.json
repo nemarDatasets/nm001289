@@ -1,0 +1,37 @@
+{
+  "onset": {
+    "Description": "Time of the first sample of the label segment, from the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the label segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Movement name or code as documented upstream",
+    "Levels": {
+      "thumb_flexion_extension": "movement 1: thumb flexion/extension (movement list of the upstream record description)",
+      "thumb_abduction_adduction": "movement 2: thumb abduction/adduction (movement list of the upstream record description)",
+      "index_finger_flexion_extension": "movement 3: index finger flexion/extension (movement list of the upstream record description)",
+      "middle_finger_flexion_extension": "movement 4: middle finger flexion/extension (movement list of the upstream record description)",
+      "combined_ring_and_little_fingers_flexion_extension": "movement 5: combined ring and little fingers flexion/extension (movement list of the upstream record description)",
+      "index_pointer": "movement 6: index pointer (movement list of the upstream record description)",
+      "cylindrical_grip": "movement 7: cylindrical grip (movement list of the upstream record description)",
+      "lateral_grip": "movement 8: lateral grip (movement list of the upstream record description)",
+      "tripod_grip": "movement 9: tripod grip (movement list of the upstream record description)"
+    }
+  },
+  "value": {
+    "Description": "Integer code of the label vector (the code stored in the upstream file)"
+  },
+  "repetition": {
+    "Description": "Repetition counter of the label (rerepetition for restimulus, repetition for stimulus) at the first sample of the segment; n/a when the file has no such counter"
+  },
+  "label_source": {
+    "Description": "Which upstream label vector the event comes from",
+    "Levels": {
+      "restimulus": "label vector whose movement duration was refined a posteriori to correspond to the real movement (upstream `restimulus`)",
+      "stimulus": "label vector as the movement was cued on the screen (upstream `stimulus`)"
+    }
+  }
+}
